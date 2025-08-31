@@ -1,0 +1,93 @@
+
+@import './CommonTitleBox.css';
+@import './CommonCard.css';
+
+.view-reviews-page {
+  padding: 20px;
+  max-width: 1000px;
+  margin: 0 auto;
+  background-color: #f8f9fa; 
+  border-radius: 8px;
+}
+
+.view-reviews-page h1 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.message {
+  background-color: #e0f7fa;
+  color: #00796b;
+  padding: 10px;
+  border-radius: 5px;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  background-color: #ffffff;
+  border-radius: 15px; 
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); 
+}
+
+.tabs button {
+  background-color: transparent;
+  border: none;
+  padding: 12px 25px;
+  font-size: 1.1em;
+  font-weight: 600;
+  color: #6c757d;
+  cursor: pointer;
+  transition: color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px; 
+  margin: 0 8px; 
+}
+
+.tabs button:hover {
+  color: #3e7671;
+  background-color: #f0f0f0; 
+}
+
+.tabs button.tab-active {
+  background-color: #3e7671;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(62, 118, 113, 0.3); 
+}
+
+.tab-content {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 15px; 
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); 
+}
+
+.my-reviews-section p,
+.other-reviews-section p {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .view-reviews-page {
+    padding: 15px;
+  }
+
+  .tabs {
+    flex-direction: column;
+    padding: 5px;
+  }
+
+  .tabs button {
+    margin: 5px 0;
+  }
+
+  .tab-content {
+    padding: 15px;
+  }
+}

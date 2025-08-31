@@ -1,0 +1,8 @@
+.dashbox-grid-container {
+  min-width: 1090px;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-top: 30px;
+  place-items: center;
+}

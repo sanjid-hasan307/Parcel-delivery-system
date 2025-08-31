@@ -1,0 +1,84 @@
+
+@import './CommonTitleBox.css';
+
+.user-details-page {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 15px; 
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1); 
+  margin-top: 30px;
+}
+
+.user-details-page .tabs {
+  display: flex;
+  justify-content: center;
+  margin-bottom: 30px;
+  background-color: #f0f2f5; 
+  border-radius: 12px; 
+  padding: 8px; 
+  box-shadow: inset 0 1px 5px rgba(0, 0, 0, 0.05); 
+}
+
+.user-details-page .tabs button {
+  background-color: transparent;
+  border: none;
+  padding: 12px 25px; 
+  font-size: 1.05em;
+  font-weight: 600;
+  color: #6c757d;
+  cursor: pointer;
+  transition: color 0.3s ease, background-color 0.3s ease, box-shadow 0.3s ease;
+  border-radius: 10px; 
+  margin: 0 5px;
+}
+
+.user-details-page .tabs button:hover {
+  color: #3e7671;
+  background-color: #e9ecef; 
+}
+
+.user-details-page .tabs button.tab-active {
+  background-color: #3e7671;
+  color: #ffffff;
+  box-shadow: 0 4px 10px rgba(62, 118, 113, 0.3); 
+}
+
+.user-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-content: center;
+  padding: 10px; 
+}
+
+.user-details-page p {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+.user-details-page .error-message {
+  color: #dc3545;
+  text-align: center;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .user-details-page {
+    padding: 15px;
+  }
+
+  .user-details-page .tabs {
+    flex-direction: column;
+    padding: 5px;
+  }
+
+  .user-details-page .tabs button {
+    margin: 5px 0;
+  }
+
+  .user-cards-grid {
+    grid-template-columns: 1fr; 
+  }
+}

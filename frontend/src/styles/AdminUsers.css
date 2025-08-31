@@ -1,0 +1,120 @@
+.admin-users-container {
+  background-color: #f8f9fa;
+}
+
+.admin-users-card {
+  background-color: #ffffff;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+  border-radius: 1rem;
+}
+
+.admin-users-table-container {
+  overflow-x: auto;
+}
+
+.admin-users-table {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 1rem;
+  overflow: hidden;
+  border: 1px solid #dee2e6;
+}
+
+.admin-users-table thead {
+  background-color: #3e7671;
+}
+
+.admin-users-table th {
+  padding: 1rem;
+  text-align: left;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: white;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.admin-users-table tbody tr {
+  border-bottom: 1px solid #dee2e6;
+  transition: background-color 0.3s ease;
+}
+
+.admin-users-table tbody tr:last-child {
+  border-bottom: none;
+}
+
+.admin-users-table tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+.admin-users-table td {
+  padding: 1rem;
+  font-size: 1rem;
+  color: #495057;
+  vertical-align: middle;
+}
+
+.admin-users-table td:last-child {
+  display: flex;
+  gap: 8px;
+  align-items: center;
+}
+
+.admin-users-table .table-button {
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.3rem;
+  cursor: pointer;
+  font-size: 0.8rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.admin-users-table .table-button.edit-button {
+  background-color: #3e7671;
+  color: white;
+}
+
+.admin-users-table .table-button.edit-button:hover {
+  background-color: #2b524d;
+}
+
+.admin-users-table .table-button.delete-button {
+  background-color: #dc3545;
+  color: white;
+}
+
+.admin-users-table .table-button.delete-button:hover {
+  background-color: #c82333;
+}
+
+.admin-users-table .profile-photo {
+  height: 3rem; 
+  width: 3rem; 
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #ffffff; 
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1); 
+}
+
+.admin-users-table .no-photo {
+  height: 3rem; 
+  width: 3rem; 
+  border-radius: 50%;
+  background-color: #e9ecef;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #6c757d;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.admin-users-table .no-photo-svg {
+  height: 3rem; 
+  width: 3rem; 
+  border-radius: 50%;
+  background-color: #e9ecef;
+  padding: 0.5rem; 
+}

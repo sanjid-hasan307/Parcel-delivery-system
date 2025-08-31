@@ -1,0 +1,53 @@
+.parcel-card-sender {
+  background-color: rgba(62, 118, 113, 0.05); 
+  border: 1px solid #3e7671; 
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  border-radius: 0.75rem;
+  padding: 1.5rem;
+  transition: all 0.3s ease;
+}
+
+.parcel-card-sender:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+.parcel-card-sender .common-card-header .common-card-title {
+  color: #3e7671;
+}
+
+.parcel-card-sender .common-card-subtitle .status-pending {
+  color: #faad14;
+}
+
+.parcel-card-sender .common-card-subtitle .status-accepted {
+  color: #52c41a; 
+}
+
+.parcel-card-sender .common-card-subtitle .status-in-transit {
+  color: #3e7671; 
+}
+
+.parcel-card-sender .common-card-subtitle .status-delivered {
+  color: #52c41a; 
+}
+
+.parcel-card-sender .common-card-subtitle .status-cancelled {
+  color: #f5222d;
+}
+
+.parcel-card-sender .common-card-item {
+  background-color: rgba(62, 118, 113, 0.02); 
+}
+
+.parcel-card-sender .common-card-label {
+  color: #3e7671;
+}
+
+.parcel-card-sender .common-card-value {
+  color: #2b524d; 
+}
+
+.parcel-card-sender .common-card-button.logout {
+  background-image: linear-gradient(to right, #f5222d 0%, #cf1322 100%); 
+}

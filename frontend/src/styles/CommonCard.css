@@ -1,0 +1,294 @@
+.common-card {
+  background-color: #ffffff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  border-radius: 0.75rem; 
+  padding: 1.8rem; 
+  max-width: 28rem;
+  margin: 1.5rem auto;
+  transform: translateY(0);
+  transition: all 0.3s ease-in-out;
+  border: 1px solid #f0f0f0; 
+  background: linear-gradient(145deg, #ffffff, #f8f8f8); 
+}
+
+.common-card:hover {
+  transform: translateY(-5px); 
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15); 
+}
+
+.profile-picture-container {
+  text-align: center;
+  margin-bottom: 1.2rem; 
+}
+
+.profile-picture {
+  width: 5.5rem; 
+  height: 5.5rem; 
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto;
+  border: 3px solid #3e7671; 
+  box-shadow: 0 0 0 1px rgba(62, 118, 113, 0.3); 
+  transition: transform 0.2s ease;
+}
+
+.profile-picture:hover {
+  transform: scale(1.03); 
+}
+
+.common-card-header {
+  text-align: center;
+  margin-bottom: 1.5rem; 
+}
+
+.common-card-title {
+  font-size: 1.8rem; 
+  font-weight: 800; 
+  color: #333333; 
+  margin-bottom: 0.5rem; 
+  text-shadow: none;
+}
+
+.common-card-subtitle {
+  font-size: 1.1rem; 
+  color: #666666; 
+}
+
+.common-card-role {
+  font-weight: 600; 
+  text-transform: capitalize; 
+  letter-spacing: 0.02em; 
+  color: #3e7671; 
+}
+
+.common-card-body {
+  margin-bottom: 1.5rem; 
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem; 
+}
+
+.common-card-item {
+  display: flex;
+  align-items: center;
+  justify-content: flex-start; 
+  flex-wrap: wrap;
+  gap: 5px; 
+  padding: 0.7rem;
+  background-color: #f9f9f9; 
+  border-radius: 0.5rem; 
+  border: 1px solid #eeeeee; 
+}
+
+.common-card-label {
+  color: #555555; 
+  font-weight: 500; 
+  flex-shrink: 0; 
+  min-width: 60px; 
+}
+
+.common-card-value {
+  color: #444444; 
+  flex-grow: 1; 
+  
+  font-weight: 400; 
+}
+
+.common-card-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem; 
+}
+
+.common-card-actions-bottom {
+  margin-top: 1rem; /* Adjust as needed */
+}
+
+.common-card-button {
+  width: 100%;
+  padding: 0.8rem; 
+  border: none;
+  border-radius: 0.5rem; 
+  font-weight: 600;
+  color: #ffffff;
+  cursor: pointer;
+  transition: all 0.2s ease; 
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  text-shadow: none;
+  background-color: #3e7671;
+}
+
+.common-card-button:hover {
+  background-position: center;
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+  transform: translateY(-1px);
+}
+
+.common-card-button.edit-profile {
+  background-image: linear-gradient(to right, #3e7671 0%, #2b524d 50%, #3e7671 100%); 
+}
+
+.common-card-button.logout {
+  background-image: linear-gradient(to right, #e74c3c 0%, #c0392b 100%); 
+}
+
+
+.dashbox-card {
+  background-color: #ffffff;
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+  border-radius: 1rem;
+  padding: 1.5rem;
+  transform: translateY(0);
+  transition: all 0.4s ease-in-out;
+  border: 1px solid #e0e0e0;
+  background: linear-gradient(145deg, #ffffff, #f5f5f5);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  cursor: pointer; 
+}
+
+.dashbox-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 20px 30px rgba(0, 0, 0, 0.2);
+}
+
+.dashbox-title {
+  font-size: 1.5rem;
+  font-weight: 800;
+  color: #2c3e50;
+  margin-bottom: 0.8rem;
+}
+
+.dashbox-content {
+  color: #555;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.dashbox-button {
+  margin-top: 1.2rem;
+  padding: 0.8rem 1.5rem;
+  border-radius: 0.75rem;
+  font-weight: 700;
+  color: #ffffff;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  background-size: 200% auto;
+  text-align: center;
+  text-decoration: none; 
+}
+
+.dashbox-button:hover {
+  background-position: right center;
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px);
+}
+
+.dashbox-button.green {
+  background-image: linear-gradient(to right, #2ecc71 0%, #27ae60 50%, #2ecc71 100%);
+}
+
+.dashbox-button.blue {
+  background-image: linear-gradient(to right, #3498db 0%, #2980b9 50%, #3498db 100%);
+}
+
+.dashbox-button.purple {
+  background-image: linear-gradient(to right, #9b59b6 0%, #8e44ad 50%, #9b59b6 100%);
+}
+
+.dashbox-button.yellow {
+  background-image: linear-gradient(to right, #f1c40f 0%, #f39c12 50%, #f1c40f 100%);
+}
+
+.dashbox-button.red {
+  background-image: linear-gradient(to right, #e74c3c 0%, #c0392b 50%, #e74c3c 100%);
+}
+
+@media (max-width: 768px) {
+  .common-card {
+    padding: 1.5rem;
+    margin: 1rem auto;
+  }
+
+  .profile-picture {
+    width: 5rem;
+    height: 5rem;
+  }
+
+  .common-card-title {
+    font-size: 1.8rem;
+  }
+
+  .common-card-subtitle {
+    font-size: 1rem;
+  }
+
+  .common-card-item {
+    padding: 0.7rem;
+  }
+
+  .common-card-button {
+    padding: 0.7rem;
+  }
+
+  .dashbox-card {
+    padding: 1.2rem;
+  }
+
+  .dashbox-title {
+    font-size: 1.3rem;
+  }
+
+  .dashbox-content {
+    font-size: 0.9rem;
+  }
+
+  .dashbox-button {
+    padding: 0.7rem 1.2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .common-card {
+    padding: 1rem;
+    margin: 0.5rem auto;
+  }
+
+  .profile-picture {
+    width: 4rem;
+    height: 4rem;
+  }
+
+  .common-card-title {
+    font-size: 1.5rem;
+  }
+
+  .common-card-subtitle {
+    font-size: 0.9rem;
+  }
+
+  .common-card-item {
+    padding: 0.5rem;
+  }
+
+  .common-card-button {
+    padding: 0.6rem;
+  }
+
+  .dashbox-card {
+    padding: 1rem;
+  }
+
+  .dashbox-title {
+    font-size: 1.2rem;
+  }
+
+  .dashbox-content {
+    font-size: 0.8rem;
+  }
+
+  .dashbox-button {
+    padding: 0.6rem 1rem;
+  }
+}

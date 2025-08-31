@@ -1,0 +1,133 @@
+
+@import './CommonTitleBox.css';
+
+.rewards-page {
+  background-color: #ffffff;
+  padding: 30px;
+  border-radius: 15px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  margin-top: 30px;
+}
+
+.rewards-summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.summary-card {
+  background-color: #f8f9fa;
+  border-radius: 12px;
+  padding: 25px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: transform 0.2s ease-in-out;
+}
+
+.summary-card:hover {
+  transform: translateY(-5px);
+}
+
+.summary-card h3 {
+  font-size: 1.3em;
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.points-display {
+  font-size: 2.5em;
+  font-weight: 700;
+  color: #3e7671;
+  margin-bottom: 10px;
+}
+
+.points-display small {
+  font-size: 0.5em;
+  font-weight: 400;
+  color: #6c757d;
+}
+
+.summary-card .description {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.bonus-status {
+  font-size: 1em;
+  font-weight: 600;
+  color: #28a745;
+  margin-top: 10px;
+}
+
+.rewards-history h2 {
+  font-size: 1.8em;
+  color: #333;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.history-table-container {
+  overflow-x: auto;
+}
+
+.history-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.history-table th,
+.history-table td {
+  border: 1px solid #e9ecef;
+  padding: 12px 15px;
+  text-align: left;
+}
+
+.history-table th {
+  background-color: #f0f2f5;
+  font-weight: 600;
+  color: #495057;
+  text-transform: uppercase;
+  font-size: 0.9em;
+}
+
+.history-table tbody tr:nth-child(even) {
+  background-color: #fdfdfd;
+}
+
+.history-table tbody tr:hover {
+  background-color: #f5f5f5;
+}
+
+.rewards-page .error-message {
+  color: #dc3545;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.rewards-page p {
+  text-align: center;
+  color: #666;
+  font-style: italic;
+  margin-top: 20px;
+}
+
+@media (max-width: 768px) {
+  .rewards-page {
+    padding: 15px;
+  }
+
+  .rewards-summary {
+    grid-template-columns: 1fr;
+  }
+
+  .summary-card {
+    padding: 20px;
+  }
+
+  .history-table th,
+  .history-table td {
+    padding: 8px 10px;
+    font-size: 0.85em;
+  }
+}
